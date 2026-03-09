@@ -18,7 +18,7 @@
 
 Sistema de **gerenciamento de estoque para supermercados**.
 
-O sistema permite que **gerentes** gerenciem produtos, acompanhem vendas e gerem relatórios de controle.
+O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhem vendas, e gerem relatórios de controle.
 
 **Estoquistas** podem consultar o estoque e solicitar reposição de produtos quando necessário.
 
@@ -27,14 +27,28 @@ O sistema permite que **gerentes** gerenciem produtos, acompanhem vendas e gerem
 ---
 
 ##  Clientes, Usuários e demais Envolvidos
+> Clientes :  Pequenas e grandes redes de supermercado.
+
+> Usuários : Gerente de vendas, Analista do Sistema e Funcionários.
+
+> Envolvidos : Equipe de tecnologia responsável pelo instalação do sistema.
 
 ---
 
 ## Principais Critérios de Qualidade
+> **Desempenho**: página carrega com alta velocidade e acesso simultâneo de vários usuários.
+**Segurança**: cada tipo de usuário possui acesso a dados específicos, dados  protegidos e separados.
+**Confiabilidade**: sistema atualiza corretamente as informações de estoque e pedidos, sem nenhum tipo de erro.
+**Usabilidade**: manuseamento fácil para uso dos administradores e funcionários (estoquistas).
 
 ---
 
 ## Casos de Uso
+
+| Sistema Caixa | Funcionário | Gerente | Analista |
+|---------------|-------------|---------|----------|
+| Registrar vendas | Solicitar produtos | Cadastrar produto | Gerenciar cenário de vendas |
+| Dar baixa estoque | Gerenciar demanda | Admitir solicitações | Analisar planilhas |
 
 ---
 
