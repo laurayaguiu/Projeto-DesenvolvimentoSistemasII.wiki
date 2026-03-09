@@ -20,7 +20,7 @@ Sistema de **gerenciamento de estoque para supermercados**.
 
 O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhem vendas, e gerem relatórios de controle.
 
-**Estoquistas** podem consultar o estoque e solicitar reposição de produtos quando necessário.
+**Estoquistas** podem consultar o estoque, atualizar as quantidades após uma entrega e solicitar reposição de produtos quando necessário.
 
 **Operadores de caixa** registram vendas e o sistema atualiza automaticamente as quantidades disponíveis no estoque após cada venda.
 
