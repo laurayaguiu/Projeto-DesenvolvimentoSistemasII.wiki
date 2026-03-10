@@ -5,6 +5,7 @@
 ### Problemática a ser solucionada
 
 > Dificuldade no controle organizacional do estoque.
+> Descontrole de produtos vencidos.
 > Falta de atualização das quantidades disponíveis, venda de produtos já esgotados e ruptura de estoque.
 > Clientes insatisfeitos e cancelamento de compras.
 
