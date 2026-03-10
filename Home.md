@@ -21,6 +21,8 @@ Sistema de **gerenciamento de estoque para supermercados**.
 
 O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhem vendas, e gerem relatórios de controle (previsão de duração do estoque e giro de estoque).
 
+O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sobre os produtos que devem ser cadastrados e priorizados.
+
 **Estoquistas** podem consultar o estoque, atualizar as quantidades após uma entrega e solicitar reposição de produtos quando necessário.
 
 **Operadores de caixa** registram vendas e o sistema atualiza automaticamente as quantidades disponíveis no estoque após cada venda.
@@ -46,11 +48,11 @@ O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhe
 
 ## Casos de Uso
 
-| Sistema Caixa     | Estoquista          | Gerente              | Analista                    |
-|-------------------|---------------------|----------------------|-----------------------------|
-| Registrar vendas  | Verificar ausências | Cadastrar produto    | Gerenciar vendas            |
-| Consultar estoque |  Solicitar produtos | Admitir solicitações |                             |
-|                   | Consultar validades | Gerenciar demanda    |                             |
+| Sistema Caixa     | Estoquista          | Gerente              | Analista                    | Financeiro         |
+|-------------------|---------------------|----------------------|-----------------------------|--------------------|
+| Registrar vendas  | Verificar ausências | Cadastrar produto    | Gerenciar vendas            | Gerenciar demanda  |
+| Consultar estoque |  Solicitar produtos | Admitir solicitações |                             |                    |
+|                   | Consultar validades |                      |                             |                    |
 ---
 
 ## Casos de Uso Resumidos
@@ -78,8 +80,8 @@ O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhe
 ### Admitir solicitações(Gerente)
 > Sistema notifica Gerente de novas solicitações. Gerente analisa as informações. Sistema pondera produtos com maior prioridade. Gerente aceita / nega solicitações. 
 
-### Gerenciar demanda(Gerente)
-> Gerente faz login. Sistema exibe dashboard com estatísticas da saída de produtos. Gerente seleciona produtos com alta demanda. Sistema pergunta se deseja aumentar a quantidade no próximo pedido. Gerente responde sim / não.
+### Gerenciar demanda(Financeiro)
+> Financeiro faz login. Sistema exibe dashboard com estatísticas da saída de produtos. Financeiro seleciona produtos com alta demanda. Sistema pergunta se deseja aumentar a quantidade no próximo pedido. Financeiro responde sim / não.
 
 ### Gerenciar vendas(Analista)
 > Analista acessa o sistema e seleciona "Histórico de Vendas". Sistema exibe tabelas de dados. Analista analisa o cenário. Sistema fornece opção de alimentar dados de um produto no dashboard. Analista seleciona produtos com performance relevante. Sistema confirma o compartilhamento de dados.
