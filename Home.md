@@ -77,13 +77,13 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 ### Cadastrar Produtos (Gerente)
 > Gerente faz login. Sistema exibi opções de ações. Gerente seleciona "Cadastrar Novos Produtos". Sistema exige informações. Gerente insere informações do novo produto. Sistema da baixa e atualiza informações.
 
-### Admitir solicitações(Gerente)
+### Admitir solicitações (Gerente)
 > Sistema notifica Gerente de novas solicitações. Gerente analisa as informações. Sistema pondera produtos com maior prioridade. Gerente aceita / nega solicitações. 
 
-### Gerenciar demanda(Financeiro)
+### Gerenciar demanda (Financeiro)
 > Financeiro faz login. Sistema exibe dashboard com estatísticas da saída de produtos. Financeiro seleciona produtos com alta demanda. Sistema pergunta se deseja aumentar a quantidade no próximo pedido. Financeiro responde sim / não.
 
-### Gerenciar vendas(Analista)
+### Gerenciar vendas (Analista)
 > Analista acessa o sistema e seleciona "Histórico de Vendas". Sistema exibe tabelas de dados. Analista analisa o cenário. Sistema fornece opção de alimentar dados de um produto no dashboard. Analista seleciona produtos com performance relevante. Sistema confirma o compartilhamento de dados.
  
 
