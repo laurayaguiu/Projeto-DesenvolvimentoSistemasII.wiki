@@ -90,6 +90,47 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 ---
 
 ## Caso de Uso Crítico
+### Especificação de caso de uso
+| Identificador     | UC01         | 
+|-------------------|---------------------|
+| Nome   | Registrar Vendas | 
+| Atores |  Sistema Caixa | 
+| Sumário | Quando um cliente deseja finalizar sua compra ele se dirige ao caixa. O caixa escaneia os produtos e conclui a compra, o sistema automaticamente dá baixa no estoque após finalização. |
+| Pré-condição | Caixa deve estar com acesso liberado no sistema. |
+| Pós-condição | Sistema com quantidade atualizada dos produtos processados e informações de venda registrada. |
+| Pontos de Inclusão | |
+| Pontos de Extensão | |
+
+### Fluxo Principal
+| Ações Ator | Ações do Sistema |
+|-------------------|---------------------|
+| 1.Caixa escaneia produtos. | |
+|| 2. O sistema inicializa e registra produtos na compra. |
+| 3.Caixa finaliza o escaneamento dos produtos. ||
+|| 4.O sistema calcula o total a ser pago da compra. |
+| 5.Caixa exibe preço e exige pagamento. ||
+|| 6.O sistema emite nota fiscal e registra a baixa no estoque. |
+
+### Fluxo Alternativo 1.b. Falha no Escaneamento
+| Ações Ator | Ações do Sistema |
+|-------------------|---------------------|
+| 1. Caixa tenta escanear um produto. | |
+|| 2. O sistema não reconhece o código de barras. |
+| 3. Busca o produto manualmente no sistema pelo nome ou código. ||
+|| 4. Sistema exibe lista de produtos correspondentes. |
+| 5. Seleciona o produto correto. ||
+|| 6. O sistema adiciona o produto à compra. |
+|| 7. Sistema recalcula valor total da venda. |
+| 8.  Continua registrando demais produtos. ||
+
+##Fluxo de Exceção: 1.c. Caixa desconectado do Sistema.
+| Ações Ator | Ações do Sistema |
+|-------------------|---------------------|
+|1. Caixa escaneia produtos | |
+|2. Caixa finaliza compra | |
+||3. O sistema não dá baixa em itens que foram vendidos pelo caixa.|
+|| 4. Sistema exibe lista de produtos correspondentes. |
+||4. O sistema fica com dados incorretos.|
 
 ---
 
