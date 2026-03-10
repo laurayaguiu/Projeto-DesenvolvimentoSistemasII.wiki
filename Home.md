@@ -79,13 +79,11 @@ O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhe
 > Sistema notifica Gerente de novas solicitações. Gerente analisa as informações. Sistema pondera produtos com maior prioridade. Gerente aceita / nega solicitações. 
 
 ### Gerenciar demanda(Gerente)
-> 
+> Gerente faz login. Sistema exibe dashboard com estatísticas da saída de produtos. Gerente seleciona produtos com alta demanda. Sistema pergunta se deseja aumentar a quantidade no próximo pedido. Gerente responde sim / não.
 
 ### Gerenciar cenário de vendas(Analista)
-> 
-
-### Analisar planilhas (Analista )
-> 
+> Analista acessa o sistema. Analista seleciona "Histórico de Vendas". Sistema exibe tabelas de dados. Analista analisa o cenário. Sistema fornece opção de alimentar dados de um produto no dashboard. Analista seleciona produtos com performance relevante. Sistema confirma o compartilhamento de dados.
+ 
 
 ---
 
