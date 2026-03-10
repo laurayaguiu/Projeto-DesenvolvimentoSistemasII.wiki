@@ -48,13 +48,45 @@ O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhe
 
 | Sistema Caixa     | Estoquista          | Gerente              | Analista                    |
 |-------------------|---------------------|----------------------|-----------------------------|
-| Registrar vendas  | Solicitar produtos  | Cadastrar produto    | Gerenciar cenário de vendas |
-| Consultar estoque | Verificar ausências | Admitir solicitações | Analisar planilhas          |
+| Registrar vendas  | Verificar ausências | Cadastrar produto    | Gerenciar cenário de vendas |
+| Consultar estoque |  Solicitar produtos | Admitir solicitações | Analisar planilhas          |
 |                   | Consultar validades | Gerenciar demanda    |                             |
 ---
 
 ## Casos de Uso Resumidos
-### Registrar vendas
+
+### Registrar vendas (Sistema Caixa)
+> Sistema Caixa escaneia produtos. Sistema Estoque registra produtos na compra. Caixa finaliza compra. Sistema calcula total a ser pago. Caixa efetua o pagamento. Sistema libera nota fiscal e da baixa no estoque.
+
+### Consultar Estoque (Sistema Caixa)
+> Sistema Caixa pede acesso ao estoque. Sistema de estoque libera informações. Sistema Caixa exibi informações na tela.
+
+### Verificar Ausências (Estoquista)
+> Estoquista consulta informações do estoque. Sistema alerta sobre produtos em falta. Estoquista nota ausências.
+
+
+### Solicitar Produtos (Estoquista)
+> Estoquista pede acesso ao sistema. Sistema solicita credenciais. Estoquista faz login. Sistema libera informações específicas para esse usuário. Estoquista seleciona “Solicitar Produtos” e faz solicitação. Sistema encaminha para Gerente.
+
+
+### Consultar Validades (Estoquista)
+> Sistema informa o usuário Estoquista sobre as validades do ano. Estoquista coloca os produtos em prioridade para irem á venda . 
+
+### Cadastrar Produtos (Gerente)
+> Gerente faz login. Sistema exibi opções de ações. Gerente seleciona "Cadastrar Novos Produtos". Sistema exige informações. Gerente insere informações do novo produto. Sistema da baixa e atualiza informações.
+
+### Admitir solicitações(Gerente)
+> Sistema notifica Gerente de novas solicitações. Gerente analisa as informações. Sistema pondera produtos com maior prioridade. Gerente aceita / nega solicitações. 
+
+### Gerenciar demanda(Gerente)
+> 
+
+### Gerenciar cenário de vendas(Analista)
+> 
+
+### Analisar planilhas (Analista )
+> 
+
 ---
 
 ## Caso de Uso Crítico
