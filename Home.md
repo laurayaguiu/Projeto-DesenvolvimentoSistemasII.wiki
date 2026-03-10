@@ -19,7 +19,7 @@
 
 Sistema de **gerenciamento de estoque para supermercados**.
 
-O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhem vendas, e gerem relatórios de controle.
+O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhem vendas, e gerem relatórios de controle (previsão de duração do estoque e giro de estoque).
 
 **Estoquistas** podem consultar o estoque, atualizar as quantidades após uma entrega e solicitar reposição de produtos quando necessário.
 
