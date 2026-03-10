@@ -45,15 +45,15 @@ O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhe
 
 ## Casos de Uso
 
-| Sistema Caixa     | Funcionário         | Gerente              | Analista                    |
+| Sistema Caixa     | Estoquista        | Gerente              | Analista                    |
 |-------------------|---------------------|----------------------|-----------------------------|
 | Registrar vendas  | Solicitar produtos  | Cadastrar produto    | Gerenciar cenário de vendas |
 | Consultar estoque | Verificar ausências | Admitir solicitações | Analisar planilhas          |
-|                   |Consultar prazos     | Gerenciar demanda    |                             |
+|                   |Consultar validades  | Gerenciar demanda    |                             |
 ---
 
 ## Casos de Uso Resumidos
-
+### Registrar vendas
 ---
 
 ## Caso de Uso Crítico
