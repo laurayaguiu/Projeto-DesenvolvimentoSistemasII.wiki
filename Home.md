@@ -48,8 +48,8 @@ O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhe
 
 | Sistema Caixa     | Estoquista          | Gerente              | Analista                    |
 |-------------------|---------------------|----------------------|-----------------------------|
-| Registrar vendas  | Verificar ausências | Cadastrar produto    | Gerenciar cenário de vendas |
-| Consultar estoque |  Solicitar produtos | Admitir solicitações | Analisar planilhas          |
+| Registrar vendas  | Verificar ausências | Cadastrar produto    | Gerenciar vendas            |
+| Consultar estoque |  Solicitar produtos | Admitir solicitações |                             |
 |                   | Consultar validades | Gerenciar demanda    |                             |
 ---
 
@@ -81,8 +81,8 @@ O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhe
 ### Gerenciar demanda(Gerente)
 > Gerente faz login. Sistema exibe dashboard com estatísticas da saída de produtos. Gerente seleciona produtos com alta demanda. Sistema pergunta se deseja aumentar a quantidade no próximo pedido. Gerente responde sim / não.
 
-### Gerenciar cenário de vendas(Analista)
-> Analista acessa o sistema. Analista seleciona "Histórico de Vendas". Sistema exibe tabelas de dados. Analista analisa o cenário. Sistema fornece opção de alimentar dados de um produto no dashboard. Analista seleciona produtos com performance relevante. Sistema confirma o compartilhamento de dados.
+### Gerenciar vendas(Analista)
+> Analista acessa o sistema e seleciona "Histórico de Vendas". Sistema exibe tabelas de dados. Analista analisa o cenário. Sistema fornece opção de alimentar dados de um produto no dashboard. Analista seleciona produtos com performance relevante. Sistema confirma o compartilhamento de dados.
  
 
 ---
