@@ -93,7 +93,8 @@ O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhe
 
 ## Diagrama de Casos de Uso 
 
-<img width="489" height="451" alt="Diagrama Casos De Uso" src="https://github.com/user-attachments/assets/a7efcea3-0a60-4da5-a664-b9f31c788006" />
+<img width="421" height="401" alt="Caso Uso drawio" src="https://github.com/user-attachments/assets/0ea97bb5-09f0-4e49-b7fe-18801adba56c" />
+
 
 
 
