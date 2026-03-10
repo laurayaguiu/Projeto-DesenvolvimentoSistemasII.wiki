@@ -31,7 +31,7 @@ O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhe
 
 > Usuários : Gerente de vendas, Analista do Sistema e Funcionários.
 
-> Envolvidos : Equipe de tecnologia responsável pelo instalação do sistema.
+> Envolvidos : Diretor do Supermercado, Acionistas e Sócios.
 
 ---
 
@@ -45,11 +45,11 @@ O sistema permite que **Analistas** e **gerentes** gerenciem produtos, acompanhe
 
 ## Casos de Uso
 
-| Sistema Caixa     | Estoquista        | Gerente              | Analista                    |
+| Sistema Caixa     | Estoquista          | Gerente              | Analista                    |
 |-------------------|---------------------|----------------------|-----------------------------|
 | Registrar vendas  | Solicitar produtos  | Cadastrar produto    | Gerenciar cenário de vendas |
 | Consultar estoque | Verificar ausências | Admitir solicitações | Analisar planilhas          |
-|                   |Consultar validades  | Gerenciar demanda    |                             |
+|                   | Consultar validades | Gerenciar demanda    |                             |
 ---
 
 ## Casos de Uso Resumidos
