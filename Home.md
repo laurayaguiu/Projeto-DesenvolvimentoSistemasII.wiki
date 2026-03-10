@@ -130,7 +130,16 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 |2. Caixa finaliza compra | |
 ||3. O sistema não dá baixa em itens que foram vendidos pelo caixa.|
 || 4. Sistema exibe lista de produtos correspondentes. |
-||4. O sistema fica com dados incorretos.|
+||5. O sistema fica com dados incorretos.|
+
+##Fluxo de Exceção: 1.d. Duplicação de valores (caixa lê 2 vezes o mesmo produto).
+| Ações Ator | Ações do Sistema |
+|-------------------|---------------------|
+|1. Caixa escaneia produtos | |
+|  | 2. O sistema inicializa e registra produtos na compra. |
+||3. Sistema calcula valor do produto duplicado.|
+|4. Caixa finaliza compra.|  |
+||5. Sistema fica com dados incorretos.|
 
 ---
 
