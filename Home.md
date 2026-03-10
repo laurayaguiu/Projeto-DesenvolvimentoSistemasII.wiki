@@ -123,7 +123,7 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 || 7. Sistema recalcula valor total da venda. |
 | 8.  Continua registrando demais produtos. ||
 
-##Fluxo de Exceção: 1.c. Caixa desconectado do Sistema.
+### Fluxo de Exceção: 1.c. Caixa desconectado do Sistema.
 | Ações Ator | Ações do Sistema |
 |-------------------|---------------------|
 |1. Caixa escaneia produtos | |
@@ -132,7 +132,7 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 || 4. Sistema exibe lista de produtos correspondentes. |
 ||5. O sistema fica com dados incorretos.|
 
-##Fluxo de Exceção: 1.d. Duplicação de valores (caixa lê 2 vezes o mesmo produto).
+### Fluxo de Exceção: 1.d. Duplicação de valores (caixa lê 2 vezes o mesmo produto).
 | Ações Ator | Ações do Sistema |
 |-------------------|---------------------|
 |1. Caixa escaneia produtos | |
