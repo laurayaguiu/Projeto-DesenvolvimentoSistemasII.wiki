@@ -146,6 +146,7 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 ## Diagrama de Casos de Uso 
 
 
-<img width="457" height="401" alt="Casos De Uso drawio (1)" src="https://github.com/user-attachments/assets/644795a0-f47e-4e5a-8ebe-b9312b57c8ec" />
+
+<img width="437" height="397" alt="Diagrama Casos de Uso drawio" src="https://github.com/user-attachments/assets/2c96a6fe-aab3-43dc-8cdf-d71de872fd77" />
 
 
