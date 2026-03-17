@@ -50,7 +50,7 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 
 | Sistema Caixa     | Estoquista          | Gerente              | Analista                    | Financeiro         |
 |-------------------|---------------------|----------------------|-----------------------------|--------------------|
-| Registrar vendas  | Verificar ausências | Cadastrar produto    | Gerenciar vendas            | Gerenciar demanda  |
+| Registrar vendas  | Adicionar Estoque   | Cadastrar produto    | Gerenciar vendas            | Gerenciar demanda  |
 | Consultar estoque |  Solicitar produtos | Admitir solicitações |                             |                    |
 |                   | Consultar validades |                      |                             |                    |
 ---
@@ -63,8 +63,8 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 ### Consultar Estoque (Sistema Caixa)
 > Sistema Caixa pede acesso ao estoque. Sistema de estoque libera informações. Sistema Caixa exibi informações na tela.
 
-### Verificar Ausências (Estoquista)
-> Estoquista consulta informações do estoque. Sistema alerta sobre produtos em falta. Estoquista nota ausências.
+### Adicionar Estoque (Estoquista)
+> Estoquista recebe as entregas de produtos. Estoquista entra no sistema. Sistema mostra opções de ações. Estoquista seleciona cadastrar estoque . Sistema exibi catálogo de produtos cadastrados . Estoquista adiciona novo estoque. Sistema pede confirmação. Estoquista verifica informações e confirma. Sistema atualiza.
 
 
 ### Solicitar Produtos (Estoquista)
