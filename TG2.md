@@ -10,7 +10,7 @@ Modelo de Domínio:
 ## Telas
 ## Sistema Caixa
 
-<img width="882" height="811" alt="caixa" src="https://github.com/user-attachments/assets/8fdbb326-a3ab-4dd6-bbff-a9ae3c0a9486" />
+<img width="898" height="637" alt="Caixa" src="https://github.com/user-attachments/assets/944a7a11-aa3a-40be-9e90-29afccc26832" />
 
 ---
 > Essa tela representa o momento em que o caixa está escaneando os produtos da compra, bem como diz respeito a tela principal para usuários do tipo Sistema de Caixa.
@@ -18,7 +18,7 @@ Modelo de Domínio:
 > Ao lado direito estão s outras ações possíveis de serem efetuadas (consultar estoque e fazer outra venda) .
 ---
 
-<img width="886" height="815" alt="caixa (2)" src="https://github.com/user-attachments/assets/44c0d22d-b146-4bf6-b252-89dacac936d1" />
+<img width="898" height="637" alt="Caixa2" src="https://github.com/user-attachments/assets/031ab073-92a0-4e1c-8c91-dfd76e12c268" />
 
 ---
 > Quando o usuário escolhe a opção "Consultar Estoque", essa página será carregada.
@@ -28,13 +28,13 @@ Modelo de Domínio:
 
 ## Estoquista
 
-<img width="883" height="815" alt="estoquista1" src="https://github.com/user-attachments/assets/df4f2b85-a882-4f58-808a-e08a48084e68" />
+<img width="893" height="632" alt="Estoquista1" src="https://github.com/user-attachments/assets/dabb7b1d-e4d2-4a00-9c09-bd213b68499e" />
 
 ---
 > Página inicial de usuários do tipo "Estoquista", as opções de ações para esse usuário estão descritas na imagem (Solicitar produtos, Consultar validades e Adicionar Estoque).
 ---
 
-<img width="889" height="820" alt="Estoquista2" src="https://github.com/user-attachments/assets/54c0ce42-1042-4c74-904e-86c2db692c34" />
+<img width="897" height="637" alt="Estoquista2" src="https://github.com/user-attachments/assets/5de84eb9-2459-4a71-aadb-fac503d1c46e" />
 
 ---
 > Para a função adicionar estoque, é mostrado um catálogo com todos os produtos disponíveis, bem como uma barra de pesquisa. 
@@ -42,7 +42,7 @@ Modelo de Domínio:
 > Para aumentar o estoque, é necessário clicar no botão de "mais" do produto escolhido e inserir nova quantidade, será pedido uma conformação o valor.
 --- 
 
-<img width="891" height="819" alt="estoquista3" src="https://github.com/user-attachments/assets/551703f3-4d6f-4c41-8900-158ad7ba967e" />
+<img width="895" height="642" alt="Estoqusta3" src="https://github.com/user-attachments/assets/ad774c47-eefc-49aa-b561-e9bd74d04081" />
 
 ---
 > Para a função solicitar produto, possui uma barra de pesquisa que mostrará a quantidade desse produto pesquisado, também possui produtos recomendados por estarem com estoque negativo ou baixo.
@@ -50,7 +50,7 @@ Modelo de Domínio:
 > Quando o produto é escolhido, basta clicar no botão solicitar que uma solicitação será encaminhada para o Gerente.
 ---
 
-<img width="886" height="821" alt="estoquista4" src="https://github.com/user-attachments/assets/f35c4ba5-6a24-4a3b-b8d5-cc821365b146" />
+<img width="899" height="640" alt="Estoquista4" src="https://github.com/user-attachments/assets/d8c54b81-2dd5-4a43-a201-1bb1697711c1" />
 
 ---
 > Para a função consultar validades, o sistema mostra produtos com datas de validade próximas e os classifica como prioridade.
@@ -60,7 +60,7 @@ Modelo de Domínio:
 
 ## Gerente
 
-<img width="886" height="815" alt="gerente" src="https://github.com/user-attachments/assets/cec9331e-4abb-4cc3-864b-07b944c5cb1a" />
+<img width="892" height="640" alt="Gerente" src="https://github.com/user-attachments/assets/f95483df-6bb3-45fa-abed-d06e7b147a11" />
 
 ---
 > O Gerente , responsável pelo cadastro de novos produtos, possui como campo principal em sua página, a inserção das informações nos novos produtos.
@@ -69,7 +69,7 @@ Modelo de Domínio:
 ---
 ## Analista
 
-<img width="885" height="813" alt="analista" src="https://github.com/user-attachments/assets/6c87fa7e-b850-435d-8dcb-d9a5f8c54657" />
+<img width="903" height="640" alt="Analista" src="https://github.com/user-attachments/assets/1d02be18-3f47-4c75-b6cd-cffe1066f987" />
 
 ---
 > Sistema disponibiliza para esse tipo de usuário tabelas de dados para análise de cenário.
@@ -79,7 +79,7 @@ Modelo de Domínio:
 
 ## Financeiro
 
-<img width="885" height="816" alt="financeiro" src="https://github.com/user-attachments/assets/9ee61aa4-b9dc-4ef0-8e46-bc3cd6d71984" />
+<img width="896" height="637" alt="Financeiro" src="https://github.com/user-attachments/assets/c9522262-49de-4ab8-8853-27158af07a39" />
 
 ---
 > O financeiro, recebe as funcionabilidades de consultar estatísticas e demanda. 
