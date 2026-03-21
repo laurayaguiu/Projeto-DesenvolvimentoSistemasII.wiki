@@ -21,7 +21,7 @@ Modelo de Domínio:
 <img width="898" height="637" alt="Caixa2" src="https://github.com/user-attachments/assets/031ab073-92a0-4e1c-8c91-dfd76e12c268" />
 
 ---
-> Quando o usuário escolhe a opção "Consultar Estoque", essa página será carregada.
+> Quando o usuário escolhe a opção "Consultar Estoque", essa página será carregada, seta ao lado esquerdo volta para página inicial.
 
 > Nela é mostrado todos os produtos em estoque cadastrados, com seu código, nome e quantidade. Também é possível fazer pesquisas específicas a partir da barra de pesquisa.
 ---
@@ -37,7 +37,7 @@ Modelo de Domínio:
 <img width="897" height="637" alt="Estoquista2" src="https://github.com/user-attachments/assets/5de84eb9-2459-4a71-aadb-fac503d1c46e" />
 
 ---
-> Para a função adicionar estoque, é mostrado um catálogo com todos os produtos disponíveis, bem como uma barra de pesquisa. 
+> Para a função adicionar estoque, é mostrado um catálogo com todos os produtos disponíveis, bem como uma barra de pesquisa, seta ao lado esquerdo volta para página inicial. 
 
 > Para aumentar o estoque, é necessário clicar no botão de "mais" do produto escolhido e inserir nova quantidade, será pedido uma conformação o valor.
 --- 
@@ -45,7 +45,7 @@ Modelo de Domínio:
 <img width="895" height="642" alt="Estoqusta3" src="https://github.com/user-attachments/assets/ad774c47-eefc-49aa-b561-e9bd74d04081" />
 
 ---
-> Para a função solicitar produto, possui uma barra de pesquisa que mostrará a quantidade desse produto pesquisado, também possui produtos recomendados por estarem com estoque negativo ou baixo.
+> Para a função solicitar produto, possui uma barra de pesquisa que mostrará a quantidade desse produto pesquisado, também possui produtos recomendados por estarem com estoque negativo ou baixo, seta ao lado esquerdo volta para página inicial.
 
 > Quando o produto é escolhido, basta clicar no botão solicitar que uma solicitação será encaminhada para o Gerente.
 ---
@@ -53,7 +53,7 @@ Modelo de Domínio:
 <img width="899" height="640" alt="Estoquista4" src="https://github.com/user-attachments/assets/d8c54b81-2dd5-4a43-a201-1bb1697711c1" />
 
 ---
-> Para a função consultar validades, o sistema mostra produtos com datas de validade próximas e os classifica como prioridade.
+> Para a função consultar validades, o sistema mostra produtos com datas de validade próximas e os classifica como prioridade, seta ao lado esquerdo volta para página inicial.
 
 > O campo principal é para colocar as informações de produtos os quais o estoquista considerou realmente prioridade e que precisam ir a venda.
 ---
