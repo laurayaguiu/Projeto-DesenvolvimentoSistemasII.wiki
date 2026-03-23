@@ -1,6 +1,9 @@
 # TG2 - Modelagem de negócio e prototipação
 
 Modelo de Domínio:
+<img width="991" height="683" alt="Modelagem de Negócio drawio" src="https://github.com/user-attachments/assets/95fc6fc1-dcc3-4b2d-aa3f-473538cb8471" />
+
+
 
 1. Realize a modelagem de domínio para o projeto;
 2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
