@@ -1,13 +1,12 @@
 # TG2 - Modelagem de negócio e prototipação
 
-Modelo de Domínio:
+## Modelo de Domínio:
 <img width="991" height="683" alt="Modelagem de Negócio drawio" src="https://github.com/user-attachments/assets/95fc6fc1-dcc3-4b2d-aa3f-473538cb8471" />
 
+> Uma das principais referências utilizadas foi o padrão de **E-commerce – Carrinho de Compras**, que serviu de base para a estrutura envolvendo as classes Pedido, LinhaItem e Produto. Nesse os produtos são organizados em itens contendo quantidade e associação ao produto, ideia aplicada no modelo por meio da entidade LinhaItem . Além disso, o padrão de **Processamento de Faturas** influenciou a separação de responsabilidades no sistema, refletida na divisão entre Gerente, responsável por autorizar pedidos, e Financeiro, responsável por alterações . Também foi utilizado um **padrão organizacional** com a criação da classe Funcionário e suas especializações (Caixa, Estoquista, Gerente, Analista e Financeiro), reutilizando estruturas comuns em diferentes domínios .
 
+> Ao mesmo tempo, a modelagem foi construída com base nos casos de uso. A partir do caso de uso **Registrar vendas**, foram definidas as classes Venda, Produto e Caixa. Em **Consultar estoque**, destaca-se a classe Estoque associada ao Caixa. Nos casos Adicionar estoque, Solicitar produtos e Consultar validades, foram reforçadas as classes Estoque, Produto e Estoquista. Já em **Cadastrar produtos**, evidencia-se a classe Produto relacionada ao Gerente. O caso **Admitir solicitações** contribuiu para a definição de Pedido e sua relação com o Gerente, enquanto **Gerenciar demanda** originou a classe Financeiro. Por fim, **Gerenciar vendas** levou à definição da classe Analista, associada à análise de Venda.
 
-1. Realize a modelagem de domínio para o projeto;
-2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
-3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
 
 # Prototipação:
 ## Telas
