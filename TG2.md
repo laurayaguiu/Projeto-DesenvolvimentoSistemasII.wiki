@@ -89,4 +89,4 @@
 > Ao lado esquerdo há uma barra de pesquisa das estatísticas de cada mês do ano, ao lado é mostrados dados do mês selecionado, logo a baixo estão as informações de demanda de produtos, as quais o financeiro pode modificar.
 ---
 
-### Link do Figma: https://www.figma.com/design/pjDl7dAzTAo7tmH3T8FBts/Sem-t%C3%ADtulo?node-id=0-1&t=fGyI1vwT2ZUnYnUs-1
+### Link do Figma: https://www.figma.com/design/pjDl7dAzTAo7tmH3T8FBts/wireframes?node-id=0-1&t=VbDpbHqPtLiR244K-1
