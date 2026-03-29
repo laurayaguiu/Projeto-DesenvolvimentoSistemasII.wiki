@@ -64,9 +64,26 @@
 
 
 • Desempenho 
+> Apresentar tempos de resposta rápidos, especialmente em operações críticas como registro de vendas.
+
+> Ser capaz de processar múltiplas operações simultaneamente.
+
+> Estar disponível para uso contínuo durante o horário de funcionamento.
+
+> Garantir exatidão nos cálculos e operações realizadas.
+
+> Suportar a análise simultânea de múltiplos produtos e registros de vendas, mantendo desempenho estável durante consultas intensivas.
 
 
 
 ---
 ### Regra de Negócio
+
+| Id | Regra | Mutabilidade |Fonte|
+|----------|----------|----------|----------|
+|1 | Não é permitido registrar a venda de produtos com estoque igual a zero.  | Baixa. Regra essencial do sistema. | Controle de estoque |
+| 2  | Toda venda deve gerar um registro (nota ou comprovante).  | Baixa. Regra obrigatória.  | Processo de vendas.  |
+| 3  | Produtos com data de validade vencida não podem ser vendidos.  | Baixa. Regra obrigatória. | Normas sanitárias  |
+| 4 |Solicitações de reposição de estoque devem ser aprovadas antes de serem efetivadas.  | Baixa. Regra de controle  | Processo interno |
+
 ---
