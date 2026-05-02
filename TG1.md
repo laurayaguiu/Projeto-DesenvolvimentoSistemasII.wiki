@@ -93,25 +93,30 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 ### Especificação de caso de uso
 | Identificador     | UC01         | 
 |-------------------|---------------------|
-| Nome   | Registrar Vendas | 
-| Atores |  Sistema Caixa | 
-| Sumário | Quando um cliente deseja finalizar sua compra ele se dirige ao caixa. O caixa escaneia os produtos e conclui a compra, o sistema automaticamente dá baixa no estoque após finalização. |
-| Pré-condição | Caixa deve estar com acesso liberado no sistema. |
-| Pós-condição | Sistema com quantidade atualizada dos produtos processados e informações de venda registrada. |
+| Nome   | Adicionar Estoque | 
+| Atores |  Estoquista | 
+| Sumário | Quando uma entrega de produtos (novo estoque) chegar. O estoquista recebe esses produtos, faz login no sistema, escolhe a opção cadastrar estoque, o sistema mostra os produtos previamente cadastrados para o estoquista, ele seleciona o(s) referente(s) à entrega e confirma novo estoque. Assim, o sistema atualiza o estoque.
+. |
+| Pré-condição | O Gerente deve ter admitido a solicitação de aumento do estoque deste(s) produto(s). |
+| Pós-condição | Sistema com quantidade atualizada dos produtos. |
 | Pontos de Inclusão | |
 | Pontos de Extensão | |
 
 ### Fluxo Principal
 | Ações Ator | Ações do Sistema |
 |-------------------|---------------------|
-| 1.Caixa escaneia produtos. | |
-|| 2. O sistema inicializa e registra produtos na compra. |
-| 3.Caixa finaliza o escaneamento dos produtos. ||
-|| 4.O sistema calcula o total a ser pago da compra. |
-| 5.Caixa exibe preço e exige pagamento. ||
-|| 6.O sistema emite nota fiscal e registra a baixa no estoque. |
+| 1.Estoquista recebe demanda de produtos. | |
+|| 2. Sistema pede credenciais para login. |
+| 3.Estoquista insere informações de login. ||
+|| 4.Sistema mostra opções de ações. |
+| 5.Estoquista seleciona “cadastrar estoque”. ||
+|| 6.Sistema mostra informações dos produtos cadastrados. |
+|7.Estoquista acrescenta novo estoque.||
+||8.Sistema pede confirmação dos dados.|
+|9.Estoquista verifica informações e confirma .||
+||10.O sistema atualiza o estoque.|
 
-### Fluxo Alternativo 1.b. Falha no Escaneamento
+### Fluxo Alternativo 1.b. Falha no Escaneamento ERRADO!
 | Ações Ator | Ações do Sistema |
 |-------------------|---------------------|
 | 1. Caixa tenta escanear um produto. | |
@@ -123,23 +128,23 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 || 7. Sistema recalcula valor total da venda. |
 | 8.  Continua registrando demais produtos. ||
 
-### Fluxo de Exceção: 1.c. Caixa desconectado do Sistema.
+### Fluxo de Exceção: 1.c. Falha ao encontrar produto pelo nome.
 | Ações Ator | Ações do Sistema |
 |-------------------|---------------------|
-|1. Caixa escaneia produtos | |
-|2. Caixa finaliza compra | |
-||3. O sistema não dá baixa em itens que foram vendidos pelo caixa.|
-|| 4. Sistema exibe lista de produtos correspondentes. |
-||5. O sistema fica com dados incorretos.|
+|1. ||
+||2.|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
 
-### Fluxo de Exceção: 1.d. Duplicação de valores (caixa lê 2 vezes o mesmo produto).
-| Ações Ator | Ações do Sistema |
-|-------------------|---------------------|
-|1. Caixa escaneia produtos | |
-|  | 2. O sistema inicializa e registra produtos na compra. |
-||3. Sistema calcula valor do produto duplicado.|
-|4. Caixa finaliza compra.|  |
-||5. Sistema fica com dados incorretos.|
 
 ---
 
