@@ -131,21 +131,38 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 ### Fluxo de Exceção: 1.c. Falha ao encontrar produto pelo nome.
 | Ações Ator | Ações do Sistema |
 |-------------------|---------------------|
-|1. ||
-||2.|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|1.Estoquista recebe demanda de produtos para dar entrada no sistema.||
+||2.Sistema pede credenciais para login.|
+|3.Estoquista insere informações de login. ||
+||4.Sistema mostra opções de ações.|
+|5.Estoquista seleciona “cadastrar estoque”.||
+||6.Sistema mostra informações dos produtos cadastrados.|
+|7. Estoquista pesquisa pelo nome do produto que deseja aumentar o estoque. ||
+||8.Sistema falha em encontrar produto.|
+|9.Estoquista busca produto pelo código.||
+||10.Sistema encontra produto.|
+|11..Estoquista acrescenta novo estoque.||
+||12.Sistema pede confirmação dos dados.|
+|13.Estoquista verifica informações e confirma. ||
+||14.O sistema atualiza o estoque.|
 
-
+### Fluxo de Exceção: 1.d. Quantidade incorreta adcionada.
+| Ações Ator | Ações do Sistema |
+|-------------------|---------------------|
+| 1.Estoquista recebe demanda de produtos. | |
+|| 2. Sistema pede credenciais para login. |
+| 3.Estoquista insere informações de login. ||
+|| 4.Sistema mostra opções de ações. |
+| 5.Estoquista seleciona “cadastrar estoque”. ||
+|| 6.Sistema mostra informações dos produtos cadastrados. |
+|7.Estoquista acrescenta novo estoque.||
+||8.Sistema pede confirmação dos dados.|
+|9.Estoquista verifica informações e percebe erro.||
+|10.Estoquista cancela ação.||
+|11.Estoquista acrescenta novo estoque correto.||
+||12.O sistema pede novamente confirmação dos dados.|
+|13.Estoquista verifica informações e confirma. ||
+||14.O sistema atualiza o estoque.|
 ---
 
 ## Diagrama de Casos de Uso 
