@@ -116,17 +116,19 @@ O **Financeiro** pode analisar o dashboard e, a partir dele, tomar decisões sob
 |9.Estoquista verifica informações e confirma .||
 ||10.O sistema atualiza o estoque.|
 
-### Fluxo Alternativo 1.b. Falha no Escaneamento ERRADO!
+### Fluxo Alternativo 1.b. Cancelamento da operação
 | Ações Ator | Ações do Sistema |
 |-------------------|---------------------|
-| 1. Caixa tenta escanear um produto. | |
-|| 2. O sistema não reconhece o código de barras. |
-| 3. Busca o produto manualmente no sistema pelo nome ou código. ||
-|| 4. Sistema exibe lista de produtos correspondentes. |
-| 5. Seleciona o produto correto. ||
-|| 6. O sistema adiciona o produto à compra. |
-|| 7. Sistema recalcula valor total da venda. |
-| 8.  Continua registrando demais produtos. ||
+| 1. Estoquista recebe as entregas de produtos. | |
+|| 2. Sistema pede credenciais para login.|
+| 3. Estoquista insere informações de login. ||
+||4. Sistema mostra opções de ações. |
+| 5. Estoquista seleciona “cadastrar estoque”.||
+|| 6. Sistema exibe catálogo de produtos cadastrados. |
+| 7. Estoquista adiciona novo estoque.||
+||8. Sistema pede confirmação dos dados. |
+|9. Estoquista verifica as informações e seleciona “cancelar operação”.||
+||10. Sistema cancela a operação e retorna ao menu principal.|
 
 ### Fluxo de Exceção: 1.c. Falha ao encontrar produto pelo nome.
 | Ações Ator | Ações do Sistema |
